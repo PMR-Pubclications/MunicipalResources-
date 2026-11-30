@@ -90,3 +90,11 @@ document.addEventListener('keydown', (e) => {
 });
 
 document.getElementById('btn-voice-cmd').addEventListener('click', () => sendAction('hw_voice_stream'));
+
+<div class="row-group checkbox-row">
+    <label>
+        <input type="checkbox" id="pdf_flatten_and_sign" checked>
+        ATOMIC FLATTEN + CERTIFIED SIGNATURE (SIMULTANEOUS ON EXPORT/SAVE)
+    </label>
+</div>
+
