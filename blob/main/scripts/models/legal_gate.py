@@ -1,11 +1,11 @@
 # Addition to scripts/config/repo_paths.py
-        "trust_main_legal_library": os.getenv(
-            "TRUST_MAIN_LEGAL_URL",
-            f"https://github.com/{org}/Trust-Main/tree/main/legal",
-        ),
-        "local_legal_cache": Path(
-            os.getenv("TRUST_MAIN_LEGAL_LOCAL", "data/legal_library")
-        ),
+#         "trust_main_legal_library": os.getenv(
+#             "TRUST_MAIN_LEGAL_URL",
+#             f"https://github.com/{org}/Trust-Main/tree/main/legal",
+#         ),
+#         "local_legal_cache": Path(
+#             os.getenv("TRUST_MAIN_LEGAL_LOCAL", "data/legal_library")
+#         ),
 
 
 # scripts/models/legal_gate.py
